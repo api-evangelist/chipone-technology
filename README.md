@@ -1,4 +1,4 @@
-# Chipone Technology
+# Beijing Chipone North Technology Co., Ltd.
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,13 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Chipone Technology is a company surfaced via the API Evangelist harvest backlog (source: secondary-market-caplight) and added to the network as a stub for full-pipeline profiling.
+Beijing Chipone North Technology Co., Ltd. (集创北方科技股份有限公司) is an internationally leading display chip design company founded in 2008. It focuses on R&D, design, and sales of display chip solutions for various panels and screens, covering LCD, LED, OLED, AR/VR, and automotive applications. The company offers a broad product portfolio including panel driver chips, power management ICs, LED backlight drivers, and SoC solutions, serving smartphones, TVs, laptops, tablets, wearables, and automotive displays. Chipone emphasizes innovation, patents, and industry standards, aiming to provide comprehensive display control technologies worldwide.
 
-**Areas:** Company
+**Areas:** LED display · OLED · VR/AR · SoC
 
-## Chipone Technology on APIs.io
+## Beijing Chipone North Technology Co., Ltd. on APIs.io
 
-Everything profiled for Chipone Technology is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/chipone-technology/](https://apis.io/providers/chipone-technology/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Beijing Chipone North Technology Co., Ltd. is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/chipone-technology/](https://apis.io/providers/chipone-technology/)** — or go straight to one of the APIs or properties below.
 
 ### Published properties
 
@@ -80,19 +80,67 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Chipone Technology Domain Security](https://apis.io/security/chipone-technology/chipone-technology-domain-security/)
+- [Beijing Chipone North Technology Co., Ltd. Domain Security](https://apis.io/security/chipone-technology/chipone-technology-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.chiponeic.com)
 
 ## API Evangelist rating
 
-**Unrated** — no public website could be reached for this company, so there was almost nothing to measure and nothing a reader could check.
+**Kin Score 1.3** — minimal · rubric 0.30.0 · scored 2026-12-15
 
-This is not a score of zero. No rating is published for this company. If that is wrong because something public exists that we missed, say so on this repository or email [info@apievangelist.com](mailto:info@apievangelist.com) and it will be re-run — free, and no justification needed.
+| Facet | Score |
+|---|---|
+| Discoverability | 35.7 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
+
+**Agent readiness 3.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/chipone-technology/](https://apis.io/providers/chipone-technology/).
 
 ## How this profile is made
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Chipone Technology: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Beijing Chipone North Technology Co., Ltd.: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
