@@ -66,7 +66,7 @@
 
 Beijing Chipone North Technology Co., Ltd. (集创北方科技股份有限公司) is an internationally leading display chip design company founded in 2008. It focuses on R&D, design, and sales of display chip solutions for various panels and screens, covering LCD, LED, OLED, AR/VR, and automotive applications. The company offers a broad product portfolio including panel driver chips, power management ICs, LED backlight drivers, and SoC solutions, serving smartphones, TVs, laptops, tablets, wearables, and automotive displays. Chipone emphasizes innovation, patents, and industry standards, aiming to provide comprehensive display control technologies worldwide.
 
-**Areas:** LED display · OLED · VR/AR · SoC
+**Areas:** LED display · OLED · VR/AR · SoC · Display
 
 ## Beijing Chipone North Technology Co., Ltd. on APIs.io
 
@@ -90,25 +90,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 1.3** — minimal · rubric 0.30.0 · scored 2026-12-15
+**Kin Score 2.2** — minimal · rubric 0.37.0 · scored 2026-12-16
 
 | Facet | Score |
 |---|---|
-| Discoverability | 35.7 |
+| Discoverability | 44.6 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 0.0 |
 | Access clarity | 0.0 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 0.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
@@ -131,6 +131,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
 
 **Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
